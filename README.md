@@ -50,7 +50,7 @@
 
 <div align="center">
 
-![Natã's GitHub Stats](https://github-readme-stats.vercel.app/api?username=natannn14&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=natannn14&theme=tokyonight&hide_border=true)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=natannn14&layout=compact&theme=tokyonight&hide_border=true)
 
