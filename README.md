@@ -10,7 +10,7 @@
   Buscando minha primeira oportunidade de estágio na área de desenvolvimento.
 </p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nat%C3%A3-borges-de-oliveira-0560571a1/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nataborgess/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/natannn14)
 
 </div>
@@ -29,10 +29,9 @@
 
 ## 📚 Atualmente estudando
 
-- 🔷 Lógica e Estruturas de Dados
 - ☕ Programação Orientada a Objetos (Java)
+- 🔷 Lógica e Estruturas de Dados
 - 🌿 Git e GitHub
-- 🔌 Fundamentos de APIs REST
 
 ---
 
@@ -42,7 +41,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
@@ -51,7 +49,6 @@
 <div align="center">
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=natannn14&theme=tokyonight&hide_border=true)
-
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=natannn14&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
@@ -60,20 +57,29 @@
 
 ## 🚀 Projetos em Destaque
 
-### 🥩 [Protein Counter](https://github.com/natannn14/protein-counter)
-> Aplicação desktop em Java para controle nutricional e ganho de massa muscular.
+### 🥗 [Macro Tracker](https://github.com/natannn14/macro-tracker)
+> Aplicação desktop em Java para controle de macronutrientes (proteína, carboidrato e gordura).
 
-- 📌 Calcula a meta diária de proteína com base no peso (g/kg)
-- 📊 Monitora o consumo ao longo do dia via interface gráfica Swing
-- ☕ Desenvolvido com Java puro, aplicando POO e boas práticas
+- 📌 Define metas por objetivo: cutting, manutenção ou bulking
+- 📊 Monitora consumo por refeição via interface gráfica Swing
+- ☕ Java puro com POO, encapsulamento e validações com IllegalArgumentException
 
 ---
 
-### 📝 [Exercícios de Lógica - Java](https://github.com/natannn14/Exerc-cios-Lista-01---Java)
-> Resoluções da Lista 01 de Lógica de Programação em Java.
+### 🎰 [Raffle Generator](https://github.com/natannn14/raffle-generator-python)
+> Automação de documentos PDF e diagramação de grades em Python.
 
-- 🎓 Curso de Engenharia de Computação – IF Goiano (Prof. Gomide)
-- 💡 Exercícios de lógica, estruturas condicionais e loops
+- 📄 Geração automática de PDFs para fluxos administrativos
+- 🐍 Desenvolvido com Python
+
+---
+
+### 📝 Listas de Exercícios — Java
+> Exercícios de lógica de programação desenvolvidos durante os estudos.
+
+- [Lista 01](https://github.com/natannn14/Lista01-Java)
+- [Lista 02](https://github.com/natannn14/Lista02-Java)
+- [Lista 03](https://github.com/natannn14/Lista03-Java) 🔄 em andamento
 
 ---
 
