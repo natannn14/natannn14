@@ -13,7 +13,7 @@
 ---
 
 ### 📌 Featured Project
-- **[blue-team-soc-lab](https://github.com/natann14/blue-team-soc-lab):** Practical SOC Tier 1 lab featuring Wazuh SIEM deployment, packet capture analysis, MITRE ATT&CK TTP mapping, CVE/CVSS vulnerability assessment, and Python hardening audit scripts.
+- **[blue-team-soc-lab](https://github.com/natannn14/blue-team-soc-lab):** Practical SOC Tier 1 lab featuring Wazuh SIEM deployment, packet capture analysis, MITRE ATT&CK TTP mapping, CVE/CVSS vulnerability assessment, and Python hardening audit scripts.
 
 ---
 
