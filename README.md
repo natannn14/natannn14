@@ -12,8 +12,9 @@
 
 ---
 
-### 📌 Featured Project
+### 📌 Featured Projects
 - **[blue-team-soc-lab](https://github.com/natannn14/blue-team-soc-lab):** Practical SOC Tier 1 lab featuring Wazuh SIEM deployment, packet capture analysis, MITRE ATT&CK TTP mapping, CVE/CVSS vulnerability assessment, and Python hardening audit scripts.
+- **[azure-cloud-security-labs](https://github.com/natannn14/azure-cloud-security-labs):** Hands-on Microsoft Azure architecture and cloud hardening labs covering Entra ID identity governance, RBAC, VNet/NSG perimeter defense, Key Vault secrets management, and Azure CLI workflows.
 
 ---
 
