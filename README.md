@@ -8,7 +8,8 @@
 ![Python](https://img.shields.io/badge/Python-Automation-yellow)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-T1110-red)
 
-Computer Engineering undergraduate at IF Goiano, based in Goiânia,
+Computer Engineering undergraduate at IF Goiano (expected 2029),
+based in Goiânia,
 Brazil. I build defensive security labs with evidence: detection
 rules, hardening audits, vulnerability triage, and cloud posture
 checks, each mapped to MITRE ATT&CK, NIST, or CIS Controls.
@@ -23,8 +24,8 @@ checks, each mapped to MITRE ATT&CK, NIST, or CIS Controls.
 Tier 1 SOC lab: tested Python CIS hardening audit, CVE/CVSS triage
 beyond raw score, NIST SP 800-61 incident response playbook, and
 Wazuh + Sigma detection rules for SSH brute-force (T1110) with
-false-positive tuning. Tcpdump analyzer ready; live capture and
-Wazuh deployment are the next phases, marked honestly in the repo.
+false-positive tuning. Live tcpdump capture completed on Fedora
+(80 packets, 2 expected findings); Wazuh deployment is next.
 
 ### [azure-cloud-security-labs](https://github.com/natannn14/azure-cloud-security-labs)
 Azure cloud security labs: read-only posture audit in Python for
@@ -67,6 +68,14 @@ including a SQL-injection regression test.
   Microsoft Entra ID (MFA, Conditional Access), Python automation.
 - **Frameworks:** MITRE ATT&CK, NIST CSF, NIST SP 800-61, CIS
   Controls, ISO/IEC 27001, LGPD, PCI-DSS.
+
+## Certifications and Community
+
+- Cisco Networking Academy: Introduction to Cybersecurity (2026)
+- ISO/IEC 27001 course completed
+- Google Cybersecurity Certificate (Coursera), in progress
+- Hackers do Bem, in progress
+- Microsoft Azure front lead, Cloud Computing Club (C³) at IF Goiano
 
 ## Currently
 
