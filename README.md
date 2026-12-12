@@ -1,23 +1,74 @@
-### Hi, I'm Natã Borges 👋
+# Natã Borges
 
-**Computer Engineering** undergraduate (IF Goiano) and aspiring **Cybersecurity Analyst (Blue Team)** with hands-on experience in network operations, perimeter/cloud security, and defensive security across multi-site B2B environments.
+**SOC Analyst (Tier 1) · Blue Team · SIEM · Incident Response · Cloud Security**
 
----
+![SOC](https://img.shields.io/badge/SOC-Blue%20Team-blue)
+![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-green)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-Cloud%20Security-blue)
+![Python](https://img.shields.io/badge/Python-Automation-yellow)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-T1110-red)
 
-### 🛡️ Technical Focus & Experience
-- **Blue Team & SOC Operations:** Alert triage, incident response, evidence collection, timeline reconstruction, log analysis (Microsoft Purview, Wazuh SIEM), EDR management (Bitdefender GravityZone), and vulnerability lifecycle tracking (CVE / CVSS).
-- **Networking & Perimeter Security:** Firewall administration (FortiGate, SonicWall, pfSense), Cloud Secure Edge (CSE / ZTNA), IPsec/SSL VPNs, packet analysis (TCP/IP, DNS, HTTP/HTTPS), and email authentication (SPF, DKIM, DMARC).
-- **Systems & Automation:** Linux server hardening (Ubuntu Server via SSH), Windows Server / Entra ID (MFA, Conditional Access), and operational automation scripts using **Python**.
-- **Frameworks & Compliance:** MITRE ATT&CK, NIST CSF, NIST SP 800-61, CIS Controls, ISO/IEC 27001, LGPD, and PCI-DSS best practices.
+Computer Engineering undergraduate at IF Goiano, based in Goiânia,
+Brazil. I build defensive security labs with evidence: detection
+rules, hardening audits, vulnerability triage, and cloud posture
+checks, each mapped to MITRE ATT&CK, NIST, or CIS Controls.
 
----
+> **Targeting:** SOC / Blue Team internship and junior roles, remote
+> or in Goiânia. Adjacent strengths in DevSecOps, cloud security,
+> and infrastructure automation.
 
-### 📌 Featured Projects
-- **[blue-team-soc-lab](https://github.com/natannn14/blue-team-soc-lab):** Practical SOC Tier 1 lab featuring Wazuh SIEM deployment, packet capture analysis, MITRE ATT&CK TTP mapping, CVE/CVSS vulnerability assessment, and Python hardening audit scripts.
-- **[azure-cloud-security-labs](https://github.com/natannn14/azure-cloud-security-labs):** Hands-on Microsoft Azure architecture and cloud hardening labs covering Entra ID identity governance, RBAC, VNet/NSG perimeter defense, Key Vault secrets management, and Azure CLI workflows.
+## Featured Projects
 
----
+### [blue-team-soc-lab](https://github.com/natannn14/blue-team-soc-lab)
+Tier 1 SOC lab: tested Python CIS hardening audit, CVE/CVSS triage
+beyond raw score, NIST SP 800-61 incident response playbook, and
+Wazuh + Sigma detection rules for SSH brute-force (T1110) with
+false-positive tuning. Tcpdump analyzer ready; live capture and
+Wazuh deployment are the next phases, marked honestly in the repo.
 
-### 📫 Connect with me
+### [azure-cloud-security-labs](https://github.com/natannn14/azure-cloud-security-labs)
+Azure cloud security labs: read-only posture audit in Python for
+broad RBAC, NSG admin ports open to the internet, and public or
+weak-TLS storage; Bicep secure baseline for NSG, Storage, and Key
+Vault; Entra ID, Conditional Access, Defender, and KQL modules.
+Live Azure execution pending, tooling and tests ready.
+
+## Skills and Evidence
+
+| Area | Skills | Evidence |
+| :--- | :--- | :--- |
+| SOC / Blue Team | Alert triage, log analysis, IR playbooks, MITRE ATT&CK | blue-team-soc-lab playbook and detections |
+| SIEM / Detection | Wazuh, Sigma, KQL | Sigma and Wazuh T1110 rules, KQL queries |
+| Linux hardening | CIS Controls, SSH, firewalld/UFW, Python | Hardening audit script, 10 unit tests |
+| Vulnerability management | CVE, CVSS, Trivy, prioritization by exposure | CVE assessment report |
+| Cloud security | Entra ID, Azure RBAC, NSG, Key Vault, Defender | Azure audit tool and Bicep baseline |
+| Networking / perimeter | TCP/IP, DNS, HTTP, FortiGate, SonicWall, pfSense, VPN | Lab runbooks and perimeter experience |
+| Automation / Dev | Python, Bash, Git, Azure CLI, Bicep | Tested scripts in both labs |
+
+## Experience and Focus
+
+- **Blue Team & SOC operations:** alert triage, incident response,
+  evidence collection, timeline reconstruction, log analysis
+  (Microsoft Purview, Wazuh), EDR management (Bitdefender
+  GravityZone), vulnerability lifecycle tracking (CVE/CVSS).
+- **Networking & perimeter:** firewall administration (FortiGate,
+  SonicWall, pfSense), Cloud Secure Edge / ZTNA, IPsec/SSL VPNs,
+  packet analysis (TCP/IP, DNS, HTTP/HTTPS), email authentication
+  (SPF, DKIM, DMARC).
+- **Systems & identity:** Linux hardening, Windows Server and
+  Microsoft Entra ID (MFA, Conditional Access), Python automation.
+- **Frameworks:** MITRE ATT&CK, NIST CSF, NIST SP 800-61, CIS
+  Controls, ISO/IEC 27001, LGPD, PCI-DSS.
+
+## Currently
+
+- Completing live lab phases: tcpdump capture on Fedora and Wazuh
+  deployment with the server on a PC and the agent on a ThinkPad.
+- Studying toward cloud and security certifications through free
+  programs, with a focus on SOC-relevant skills first.
+
+## Connect
+
 - **LinkedIn:** [linkedin.com/in/nataborgess](https://www.linkedin.com/in/nataborgess)
 - **Email:** borgesnatan412@gmail.com
+- **Location:** Goiânia, Goiás, Brazil · Remote or Goiânia hybrid/on-site
