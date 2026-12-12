@@ -33,6 +33,13 @@ weak-TLS storage; Bicep secure baseline for NSG, Storage, and Key
 Vault; Entra ID, Conditional Access, Defender, and KQL modules.
 Live Azure execution pending, tooling and tests ready.
 
+### [devsecops-appsec-lab](https://github.com/natannn14/devsecops-appsec-lab)
+Secure SDLC lab: intentionally vulnerable example with 4 classic
+flaws, fixed application (parameterized SQL, PBKDF2, security
+headers), SAST-lite scanner plus Semgrep and Gitleaks configs,
+hardened non-root container, OWASP mapping, and 5 unit tests
+including a SQL-injection regression test.
+
 ## Skills and Evidence
 
 | Area | Skills | Evidence |
@@ -43,7 +50,8 @@ Live Azure execution pending, tooling and tests ready.
 | Vulnerability management | CVE, CVSS, Trivy, prioritization by exposure | CVE assessment report |
 | Cloud security | Entra ID, Azure RBAC, NSG, Key Vault, Defender | Azure audit tool and Bicep baseline |
 | Networking / perimeter | TCP/IP, DNS, HTTP, FortiGate, SonicWall, pfSense, VPN | Lab runbooks and perimeter experience |
-| Automation / Dev | Python, Bash, Git, Azure CLI, Bicep | Tested scripts in both labs |
+| Automation / Dev | Python, Bash, Git, Azure CLI, Bicep | Tested scripts in all three labs |
+| DevSecOps / AppSec | SAST, secret scanning, container hardening, OWASP | devsecops-appsec-lab scanner and pipeline |
 
 ## Experience and Focus
 
