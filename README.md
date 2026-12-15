@@ -86,6 +86,7 @@ including a SQL-injection regression test.
 
 ## Connect
 
+- **Portfolio:** [natannn14.pages.dev](https://natannn14.pages.dev)
 - **LinkedIn:** [linkedin.com/in/nataborgess](https://www.linkedin.com/in/nataborgess)
 - **Email:** borgesnatan412@gmail.com
 - **Location:** Goiânia, Goiás, Brazil · Remote or Goiânia hybrid/on-site
