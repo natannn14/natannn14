@@ -41,7 +41,7 @@ Dockerfile gates bad examples to show that they fail. The functions are
 unit-tested; no running application was attacked.
 
 ### How AI was used
-Since 2026-12-14, the code in these labs has been written with AI assistants
+Since mid-December 2026, most code in these labs has been written with AI assistants
 under my direction, and I merge every pull request. Each
 README says what the AI did and what I did.
 
