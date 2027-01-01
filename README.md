@@ -22,7 +22,7 @@ and its limits.
 ### [blue-team-soc-lab](https://github.com/natannn14/blue-team-soc-lab)
 Wazuh SIEM at home with a custom rule for SSH brute force (T1110),
 tested with an attack I simulated myself, and Active Response blocking the
-source. I also found that a login after that alert raised no new alert. CI
+source. Testing showed that a login after that alert raised no new alert. CI
 loads the rules in a real Wazuh engine and checks the result. The repo has the
 fix for that gap; its README says whether my server has it. Also here: a small
 Linux hardening audit, a packet capture report, and an incident response playbook.
