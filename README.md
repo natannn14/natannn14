@@ -1,6 +1,6 @@
 # Natã Borges
 
-**SOC Analyst (Tier 1) · Blue Team · SIEM · Incident Response · Cloud Security**
+**Computer Engineering student · Looking for a SOC / Blue Team internship or junior role**
 
 ![SOC](https://img.shields.io/badge/SOC-Blue%20Team-blue)
 ![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-green)
@@ -10,49 +10,52 @@
 
 Computer Engineering undergraduate at IF Goiano (expected 2029),
 based in Goiânia,
-Brazil. I build defensive security labs with evidence: detection
-rules, hardening audits, vulnerability triage, and cloud posture
-checks, each mapped to MITRE ATT&CK, NIST, or CIS Controls.
+Brazil. I run home labs on SSH brute-force detection, Azure
+configuration checks, and security gates in CI. Each one lists its evidence
+and its limits.
 
 > **Targeting:** SOC / Blue Team internship and junior roles, remote
-> or in Goiânia. Adjacent strengths in DevSecOps, cloud security,
-> and infrastructure automation.
+> or in Goiânia. Also studying cloud security and DevSecOps.
 
 ## Featured Projects
 
 ### [blue-team-soc-lab](https://github.com/natannn14/blue-team-soc-lab)
-Tier 1 SOC lab: tested Python CIS hardening audit, CVE/CVSS triage
-beyond raw score, NIST SP 800-61 incident response playbook, and
-Wazuh + Sigma detection rules for SSH brute-force (T1110) with
-false-positive tuning. Live tcpdump capture completed on Fedora
-(80 packets, 2 expected findings); Wazuh deployment is next.
+Wazuh SIEM at home with a custom rule for SSH brute force (T1110),
+tested with an attack I simulated myself, and Active Response blocking the
+source. I also found that a login after that alert raised no new alert. CI
+loads the rules in a real Wazuh engine and checks the result. The repo has the
+fix for that gap; its README says whether my server has it. Also here: a small
+Linux hardening audit, a packet capture report, and an incident response playbook.
 
 ### [azure-cloud-security-labs](https://github.com/natannn14/azure-cloud-security-labs)
-Azure cloud security labs: read-only posture audit in Python for
-broad RBAC, NSG admin ports open to the internet, and public or
-weak-TLS storage; Bicep secure baseline for NSG, Storage, and Key
-Vault; Entra ID, Conditional Access, Defender, and KQL modules.
-Live Azure execution pending, tooling and tests ready.
+Read-only Python audit for broad RBAC roles, SSH/RDP open to the
+internet, and weak storage settings, plus a Bicep template for a network
+security group, virtual network, storage account, and Key Vault. Deployed once on
+2026-12-31, audited, and deleted about 4.5 hours later. There was no VM,
+so no rule was tested with real traffic.
 
 ### [devsecops-appsec-lab](https://github.com/natannn14/devsecops-appsec-lab)
-Secure SDLC lab: intentionally vulnerable example with 4 classic
-flaws, fixed application (parameterized SQL, PBKDF2, security
-headers), SAST-lite scanner plus Semgrep and Gitleaks configs,
-hardened non-root container, OWASP mapping, and 5 unit tests
-including a SQL-injection regression test.
+Vulnerable and fixed versions of the same functions, with CI gates:
+Semgrep, Gitleaks, and Trivy. CI also feeds the secret and
+Dockerfile gates bad examples to show that they fail. The functions are
+unit-tested; no running application was attacked.
+
+### How AI was used
+Since 2026-12-14, the code in these labs has been written with AI assistants
+under my direction, and I merge every pull request. Each
+README says what the AI did and what I did.
 
 ## Skills and Evidence
 
-| Area | Skills | Evidence |
+Only what a repository above can show:
+
+| Area | What I did | Evidence |
 | :--- | :--- | :--- |
-| SOC / Blue Team | Alert triage, log analysis, IR playbooks, MITRE ATT&CK | blue-team-soc-lab playbook and detections |
-| SIEM / Detection | Wazuh, Sigma, KQL | Sigma and Wazuh T1110 rules, KQL queries |
-| Linux hardening | CIS Controls, SSH, firewalld/UFW, Python | Hardening audit script, 10 unit tests |
-| Vulnerability management | CVE, CVSS, Trivy, prioritization by exposure | CVE assessment report |
-| Cloud security | Entra ID, Azure RBAC, NSG, Key Vault, Defender | Azure audit tool and Bicep baseline |
-| Networking / perimeter | TCP/IP, DNS, HTTP, FortiGate, SonicWall, pfSense, VPN | Lab runbooks and perimeter experience |
-| Automation / Dev | Python, Bash, Git, Azure CLI, Bicep | Tested scripts in all three labs |
-| DevSecOps / AppSec | SAST, secret scanning, container hardening, OWASP | devsecops-appsec-lab scanner and pipeline |
+| SIEM / Detection | Wazuh install, custom T1110 rule, `wazuh-logtest` cases on my server | blue-team-soc-lab `reports/`, `evidence/` |
+| Triage / Response | Triage of my own simulated attack; playbook and fictional practice cases | blue-team-soc-lab `reports/`, `playbooks/` |
+| Network analysis | tcpdump capture of DNS and HTTP on my laptop | blue-team-soc-lab `reports/` |
+| Cloud security | One Azure deployment, audit, and teardown, with AI running the commands I approved | azure-cloud-security-labs `evidence/` |
+| CI security gates | Semgrep, Gitleaks, and Trivy, built with AI | devsecops-appsec-lab `.github/workflows/` |
 
 ## Experience and Focus
 
@@ -79,8 +82,7 @@ including a SQL-injection regression test.
 
 ## Currently
 
-- Completing live lab phases: tcpdump capture on Fedora and Wazuh
-  deployment with the server on a PC and the agent on a ThinkPad.
+- Next lab step: applying the fix for that detection gap on my Wazuh server.
 - Studying toward cloud and security certifications through free
   programs, with a focus on SOC-relevant skills first.
 
